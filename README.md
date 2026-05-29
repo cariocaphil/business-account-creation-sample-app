@@ -1,6 +1,6 @@
 # Business Account Demo
 
-A small React sample app using [Material UI](https://mui.com/) for a financial use case: opening a business banking account.
+A small React sample app using [Material UI](https://mui.com/) for a financial use case: opening a business banking account. This app is for demo purposes only.
 
 ## Features
 
